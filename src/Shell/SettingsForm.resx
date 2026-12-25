@@ -1,0 +1,1165 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>7, 15</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>416, 550</value>
+  </data>
+  <data name="RootTableLayoutPanel.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="PagesTabControl" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="ButtonsFlowLayoutPanel" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100" /&gt;&lt;Rows Styles="AutoSize,0,AutoSize,0" /&gt;&lt;/TableLayoutSettings&gt;</value>
+  </data>
+  <data name="RootTableLayoutPanel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="RootTableLayoutPanel.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
+    <value>GrowAndShrink</value>
+  </data>
+  <data name="RootTableLayoutPanel.ColumnCount" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="RootTableLayoutPanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="RootTableLayoutPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 12</value>
+  </data>
+  <data name="RootTableLayoutPanel.RowCount" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="RootTableLayoutPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>392, 526</value>
+  </data>
+  <data name="RootTableLayoutPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;RootTableLayoutPanel.Name" xml:space="preserve">
+    <value>RootTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;RootTableLayoutPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TableLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RootTableLayoutPanel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;RootTableLayoutPanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="PagesTabControl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="PagesTabControl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="PagesTabControl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>392, 480</value>
+  </data>
+  <data name="PagesTabControl.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;PagesTabControl.Name" xml:space="preserve">
+    <value>PagesTabControl</value>
+  </data>
+  <data name="&gt;&gt;PagesTabControl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabControl, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;PagesTabControl.Parent" xml:space="preserve">
+    <value>RootTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;PagesTabControl.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="GeneralTabPage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 24</value>
+  </data>
+  <data name="GeneralTabPage.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>9, 9, 9, 9</value>
+  </data>
+  <data name="GeneralTabPage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>384, 452</value>
+  </data>
+  <data name="GeneralTabPage.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="GeneralTabPage.Text" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="&gt;&gt;GeneralTabPage.Name" xml:space="preserve">
+    <value>GeneralTabPage</value>
+  </data>
+  <data name="&gt;&gt;GeneralTabPage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;GeneralTabPage.Parent" xml:space="preserve">
+    <value>PagesTabControl</value>
+  </data>
+  <data name="&gt;&gt;GeneralTabPage.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="AirplaneTabPage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 24</value>
+  </data>
+  <data name="AirplaneTabPage.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>9, 9, 9, 9</value>
+  </data>
+  <data name="AirplaneTabPage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>384, 452</value>
+  </data>
+  <data name="AirplaneTabPage.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="AirplaneTabPage.Text" xml:space="preserve">
+    <value>Airplane</value>
+  </data>
+  <data name="&gt;&gt;AirplaneTabPage.Name" xml:space="preserve">
+    <value>AirplaneTabPage</value>
+  </data>
+  <data name="&gt;&gt;AirplaneTabPage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AirplaneTabPage.Parent" xml:space="preserve">
+    <value>PagesTabControl</value>
+  </data>
+  <data name="&gt;&gt;AirplaneTabPage.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="GeneralTableLayoutPanel.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="MinutesLabel" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="MinutesNumericUpDown" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="FlockSizeLabel" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="FlockSizeComboBox" Row="1" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="VisitorsLabel" Row="2" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="VisitorsComboBox" Row="2" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="ScenesLabel" Row="3" RowSpan="1" Column="0" ColumnSpan="2" /&gt;&lt;Control Name="ScenesCheckedListBox" Row="4" RowSpan="1" Column="0" ColumnSpan="2" /&gt;&lt;Control Name="RealSizesCheckBox" Row="5" RowSpan="1" Column="0" ColumnSpan="2" /&gt;&lt;Control Name="AllMonitorsCheckBox" Row="6" RowSpan="1" Column="0" ColumnSpan="2" /&gt;&lt;/Controls&gt;&lt;Columns Styles="AutoSize,0,Percent,100" /&gt;&lt;Rows Styles="AutoSize,0,AutoSize,0,AutoSize,0,AutoSize,0,Percent,100,AutoSize,0,AutoSize,0" /&gt;&lt;/TableLayoutSettings&gt;</value>
+  </data>
+  <data name="GeneralTableLayoutPanel.ColumnCount" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="GeneralTableLayoutPanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="GeneralTableLayoutPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 9</value>
+  </data>
+  <data name="GeneralTableLayoutPanel.RowCount" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="GeneralTableLayoutPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>366, 434</value>
+  </data>
+  <data name="GeneralTableLayoutPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;GeneralTableLayoutPanel.Name" xml:space="preserve">
+    <value>GeneralTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;GeneralTableLayoutPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TableLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;GeneralTableLayoutPanel.Parent" xml:space="preserve">
+    <value>GeneralTabPage</value>
+  </data>
+  <data name="&gt;&gt;GeneralTableLayoutPanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="AirplaneTableLayoutPanel.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="AirplaneCheckBox" Row="0" RowSpan="1" Column="0" ColumnSpan="2" /&gt;&lt;Control Name="MessagesLabel" Row="1" RowSpan="1" Column="0" ColumnSpan="2" /&gt;&lt;Control Name="MessagesListView" Row="2" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="MessageButtonsFlowLayoutPanel" Row="2" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="AirplaneHintLabel" Row="3" RowSpan="1" Column="0" ColumnSpan="2" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100,AutoSize,0" /&gt;&lt;Rows Styles="AutoSize,0,AutoSize,0,Percent,100,AutoSize,0" /&gt;&lt;/TableLayoutSettings&gt;</value>
+  </data>
+  <data name="AirplaneTableLayoutPanel.ColumnCount" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="AirplaneTableLayoutPanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="AirplaneTableLayoutPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 9</value>
+  </data>
+  <data name="AirplaneTableLayoutPanel.RowCount" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="AirplaneTableLayoutPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>366, 434</value>
+  </data>
+  <data name="AirplaneTableLayoutPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;AirplaneTableLayoutPanel.Name" xml:space="preserve">
+    <value>AirplaneTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;AirplaneTableLayoutPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TableLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AirplaneTableLayoutPanel.Parent" xml:space="preserve">
+    <value>AirplaneTabPage</value>
+  </data>
+  <data name="&gt;&gt;AirplaneTableLayoutPanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="AirplaneCheckBox.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="AirplaneCheckBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="AirplaneCheckBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>330, 19</value>
+  </data>
+  <data name="AirplaneCheckBox.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="AirplaneCheckBox.Text" xml:space="preserve">
+    <value>Let a small air&amp;plane pull banners across the sky</value>
+  </data>
+  <data name="&gt;&gt;AirplaneCheckBox.Name" xml:space="preserve">
+    <value>AirplaneCheckBox</value>
+  </data>
+  <data name="&gt;&gt;AirplaneCheckBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AirplaneCheckBox.Parent" xml:space="preserve">
+    <value>AirplaneTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;AirplaneCheckBox.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="MessagesLabel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="MessagesLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="MessagesLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 35</value>
+  </data>
+  <data name="MessagesLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 10, 3, 0</value>
+  </data>
+  <data name="MessagesLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>61, 15</value>
+  </data>
+  <data name="MessagesLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="MessagesLabel.Text" xml:space="preserve">
+    <value>&amp;Messages</value>
+  </data>
+  <data name="&gt;&gt;MessagesLabel.Name" xml:space="preserve">
+    <value>MessagesLabel</value>
+  </data>
+  <data name="&gt;&gt;MessagesLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;MessagesLabel.Parent" xml:space="preserve">
+    <value>AirplaneTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;MessagesLabel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="MessagesListView.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="MessagesListView.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 53</value>
+  </data>
+  <data name="MessagesListView.Size" type="System.Drawing.Size, System.Drawing">
+    <value>266, 326</value>
+  </data>
+  <data name="MessagesListView.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;MessagesListView.Name" xml:space="preserve">
+    <value>MessagesListView</value>
+  </data>
+  <data name="&gt;&gt;MessagesListView.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;MessagesListView.Parent" xml:space="preserve">
+    <value>AirplaneTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;MessagesListView.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="MessageColumnHeader.Text" xml:space="preserve">
+    <value>Message</value>
+  </data>
+  <data name="MessageColumnHeader.Width" type="System.Int32, mscorlib">
+    <value>240</value>
+  </data>
+  <data name="&gt;&gt;MessageColumnHeader.Name" xml:space="preserve">
+    <value>MessageColumnHeader</value>
+  </data>
+  <data name="&gt;&gt;MessageColumnHeader.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="MessageButtonsFlowLayoutPanel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="MessageButtonsFlowLayoutPanel.FlowDirection" type="System.Windows.Forms.FlowDirection, System.Windows.Forms">
+    <value>TopDown</value>
+  </data>
+  <data name="MessageButtonsFlowLayoutPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>272, 50</value>
+  </data>
+  <data name="MessageButtonsFlowLayoutPanel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="MessageButtonsFlowLayoutPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>94, 102</value>
+  </data>
+  <data name="MessageButtonsFlowLayoutPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="MessageButtonsFlowLayoutPanel.WrapContents" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;MessageButtonsFlowLayoutPanel.Name" xml:space="preserve">
+    <value>MessageButtonsFlowLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;MessageButtonsFlowLayoutPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;MessageButtonsFlowLayoutPanel.Parent" xml:space="preserve">
+    <value>AirplaneTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;MessageButtonsFlowLayoutPanel.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="AddMessageButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="AddMessageButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>88, 28</value>
+  </data>
+  <data name="AddMessageButton.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="AddMessageButton.Text" xml:space="preserve">
+    <value>&amp;Add</value>
+  </data>
+  <data name="&gt;&gt;AddMessageButton.Name" xml:space="preserve">
+    <value>AddMessageButton</value>
+  </data>
+  <data name="&gt;&gt;AddMessageButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AddMessageButton.Parent" xml:space="preserve">
+    <value>MessageButtonsFlowLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;AddMessageButton.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="EditMessageButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 37</value>
+  </data>
+  <data name="EditMessageButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>88, 28</value>
+  </data>
+  <data name="EditMessageButton.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="EditMessageButton.Text" xml:space="preserve">
+    <value>&amp;Edit</value>
+  </data>
+  <data name="&gt;&gt;EditMessageButton.Name" xml:space="preserve">
+    <value>EditMessageButton</value>
+  </data>
+  <data name="&gt;&gt;EditMessageButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;EditMessageButton.Parent" xml:space="preserve">
+    <value>MessageButtonsFlowLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;EditMessageButton.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="RemoveMessageButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 71</value>
+  </data>
+  <data name="RemoveMessageButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>88, 28</value>
+  </data>
+  <data name="RemoveMessageButton.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="RemoveMessageButton.Text" xml:space="preserve">
+    <value>&amp;Remove</value>
+  </data>
+  <data name="&gt;&gt;RemoveMessageButton.Name" xml:space="preserve">
+    <value>RemoveMessageButton</value>
+  </data>
+  <data name="&gt;&gt;RemoveMessageButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RemoveMessageButton.Parent" xml:space="preserve">
+    <value>MessageButtonsFlowLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;RemoveMessageButton.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="AirplaneHintLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="AirplaneHintLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 389</value>
+  </data>
+  <data name="AirplaneHintLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 7, 3, 0</value>
+  </data>
+  <data name="AirplaneHintLabel.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>360, 0</value>
+  </data>
+  <data name="AirplaneHintLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>355, 45</value>
+  </data>
+  <data name="AirplaneHintLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="AirplaneHintLabel.Text" xml:space="preserve">
+    <value>It comes now and then, by daylight and where the sky is open. Without a message it hardly ever flies. A message can have up to 40 characters.</value>
+  </data>
+  <data name="&gt;&gt;AirplaneHintLabel.Name" xml:space="preserve">
+    <value>AirplaneHintLabel</value>
+  </data>
+  <data name="&gt;&gt;AirplaneHintLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AirplaneHintLabel.Parent" xml:space="preserve">
+    <value>AirplaneTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;AirplaneHintLabel.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="MinutesLabel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="MinutesLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="MinutesLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 7</value>
+  </data>
+  <data name="MinutesLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 6, 24, 6</value>
+  </data>
+  <data name="MinutesLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>103, 15</value>
+  </data>
+  <data name="MinutesLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="MinutesLabel.Text" xml:space="preserve">
+    <value>&amp;Minutes per scene</value>
+  </data>
+  <data name="&gt;&gt;MinutesLabel.Name" xml:space="preserve">
+    <value>MinutesLabel</value>
+  </data>
+  <data name="&gt;&gt;MinutesLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;MinutesLabel.Parent" xml:space="preserve">
+    <value>GeneralTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;MinutesLabel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="MinutesNumericUpDown.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="MinutesNumericUpDown.Location" type="System.Drawing.Point, System.Drawing">
+    <value>139, 3</value>
+  </data>
+  <data name="MinutesNumericUpDown.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 23</value>
+  </data>
+  <data name="MinutesNumericUpDown.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;MinutesNumericUpDown.Name" xml:space="preserve">
+    <value>MinutesNumericUpDown</value>
+  </data>
+  <data name="&gt;&gt;MinutesNumericUpDown.Type" xml:space="preserve">
+    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;MinutesNumericUpDown.Parent" xml:space="preserve">
+    <value>GeneralTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;MinutesNumericUpDown.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="FlockSizeLabel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="FlockSizeLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="FlockSizeLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 36</value>
+  </data>
+  <data name="FlockSizeLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 6, 24, 6</value>
+  </data>
+  <data name="FlockSizeLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>57, 15</value>
+  </data>
+  <data name="FlockSizeLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="FlockSizeLabel.Text" xml:space="preserve">
+    <value>&amp;Flock size</value>
+  </data>
+  <data name="&gt;&gt;FlockSizeLabel.Name" xml:space="preserve">
+    <value>FlockSizeLabel</value>
+  </data>
+  <data name="&gt;&gt;FlockSizeLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FlockSizeLabel.Parent" xml:space="preserve">
+    <value>GeneralTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;FlockSizeLabel.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="FlockSizeComboBox.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="FlockSizeComboBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>139, 32</value>
+  </data>
+  <data name="FlockSizeComboBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>190, 23</value>
+  </data>
+  <data name="FlockSizeComboBox.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="FlockSizeComboBox.Items" xml:space="preserve">
+    <value>Small</value>
+  </data>
+  <data name="FlockSizeComboBox.Items1" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="FlockSizeComboBox.Items2" xml:space="preserve">
+    <value>Large</value>
+  </data>
+  <data name="&gt;&gt;FlockSizeComboBox.Name" xml:space="preserve">
+    <value>FlockSizeComboBox</value>
+  </data>
+  <data name="&gt;&gt;FlockSizeComboBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FlockSizeComboBox.Parent" xml:space="preserve">
+    <value>GeneralTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;FlockSizeComboBox.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="VisitorsLabel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="VisitorsLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="VisitorsLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 65</value>
+  </data>
+  <data name="VisitorsLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 6, 24, 6</value>
+  </data>
+  <data name="VisitorsLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 15</value>
+  </data>
+  <data name="VisitorsLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="VisitorsLabel.Text" xml:space="preserve">
+    <value>Unexpected &amp;visitors</value>
+  </data>
+  <data name="&gt;&gt;VisitorsLabel.Name" xml:space="preserve">
+    <value>VisitorsLabel</value>
+  </data>
+  <data name="&gt;&gt;VisitorsLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;VisitorsLabel.Parent" xml:space="preserve">
+    <value>GeneralTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;VisitorsLabel.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="VisitorsComboBox.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="VisitorsComboBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>139, 61</value>
+  </data>
+  <data name="VisitorsComboBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>190, 23</value>
+  </data>
+  <data name="VisitorsComboBox.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="VisitorsComboBox.Items" xml:space="preserve">
+    <value>Never</value>
+  </data>
+  <data name="VisitorsComboBox.Items1" xml:space="preserve">
+    <value>Sometimes</value>
+  </data>
+  <data name="VisitorsComboBox.Items2" xml:space="preserve">
+    <value>Often</value>
+  </data>
+  <data name="VisitorsComboBox.Items3" xml:space="preserve">
+    <value>Every chance they get</value>
+  </data>
+  <data name="&gt;&gt;VisitorsComboBox.Name" xml:space="preserve">
+    <value>VisitorsComboBox</value>
+  </data>
+  <data name="&gt;&gt;VisitorsComboBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;VisitorsComboBox.Parent" xml:space="preserve">
+    <value>GeneralTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;VisitorsComboBox.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="ScenesLabel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="ScenesLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="ScenesLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 97</value>
+  </data>
+  <data name="ScenesLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 10, 3, 0</value>
+  </data>
+  <data name="ScenesLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>43, 15</value>
+  </data>
+  <data name="ScenesLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="ScenesLabel.Text" xml:space="preserve">
+    <value>&amp;Scenes</value>
+  </data>
+  <data name="&gt;&gt;ScenesLabel.Name" xml:space="preserve">
+    <value>ScenesLabel</value>
+  </data>
+  <data name="&gt;&gt;ScenesLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ScenesLabel.Parent" xml:space="preserve">
+    <value>GeneralTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;ScenesLabel.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="ScenesCheckedListBox.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="ScenesCheckedListBox.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="ScenesCheckedListBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 115</value>
+  </data>
+  <data name="ScenesCheckedListBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>360, 256</value>
+  </data>
+  <data name="ScenesCheckedListBox.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;ScenesCheckedListBox.Name" xml:space="preserve">
+    <value>ScenesCheckedListBox</value>
+  </data>
+  <data name="&gt;&gt;ScenesCheckedListBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckedListBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ScenesCheckedListBox.Parent" xml:space="preserve">
+    <value>GeneralTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;ScenesCheckedListBox.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="RealSizesCheckBox.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="RealSizesCheckBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 384</value>
+  </data>
+  <data name="RealSizesCheckBox.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 10, 3, 3</value>
+  </data>
+  <data name="RealSizesCheckBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>329, 19</value>
+  </data>
+  <data name="RealSizesCheckBox.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="RealSizesCheckBox.Text" xml:space="preserve">
+    <value>Realistic &amp;animal sizes (small birds will be hard to spot)</value>
+  </data>
+  <data name="&gt;&gt;RealSizesCheckBox.Name" xml:space="preserve">
+    <value>RealSizesCheckBox</value>
+  </data>
+  <data name="&gt;&gt;RealSizesCheckBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RealSizesCheckBox.Parent" xml:space="preserve">
+    <value>GeneralTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;RealSizesCheckBox.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="AllMonitorsCheckBox.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="AllMonitorsCheckBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 409</value>
+  </data>
+  <data name="AllMonitorsCheckBox.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="AllMonitorsCheckBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>307, 19</value>
+  </data>
+  <data name="AllMonitorsCheckBox.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="AllMonitorsCheckBox.Text" xml:space="preserve">
+    <value>&amp;Run on every monitor (otherwise the others go black)</value>
+  </data>
+  <data name="&gt;&gt;AllMonitorsCheckBox.Name" xml:space="preserve">
+    <value>AllMonitorsCheckBox</value>
+  </data>
+  <data name="&gt;&gt;AllMonitorsCheckBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AllMonitorsCheckBox.Parent" xml:space="preserve">
+    <value>GeneralTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;AllMonitorsCheckBox.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="AboutTabPage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 24</value>
+  </data>
+  <data name="AboutTabPage.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>9, 9, 9, 9</value>
+  </data>
+  <data name="AboutTabPage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>384, 452</value>
+  </data>
+  <data name="AboutTabPage.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="AboutTabPage.Text" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="&gt;&gt;AboutTabPage.Name" xml:space="preserve">
+    <value>AboutTabPage</value>
+  </data>
+  <data name="&gt;&gt;AboutTabPage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AboutTabPage.Parent" xml:space="preserve">
+    <value>PagesTabControl</value>
+  </data>
+  <data name="&gt;&gt;AboutTabPage.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="AboutTableLayoutPanel.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="IconPictureBox" Row="0" RowSpan="5" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="ProductLabel" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="VersionLabel" Row="1" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="CopyrightLabel" Row="2" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="LicenseLabel" Row="3" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="WebsiteLinkLabel" Row="4" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="AutoSize,0,Percent,100" /&gt;&lt;Rows Styles="AutoSize,0,AutoSize,0,AutoSize,0,AutoSize,0,AutoSize,0" /&gt;&lt;/TableLayoutSettings&gt;</value>
+  </data>
+  <data name="AboutTableLayoutPanel.ColumnCount" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="AboutTableLayoutPanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="AboutTableLayoutPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 9</value>
+  </data>
+  <data name="AboutTableLayoutPanel.RowCount" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="AboutTableLayoutPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>366, 434</value>
+  </data>
+  <data name="AboutTableLayoutPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;AboutTableLayoutPanel.Name" xml:space="preserve">
+    <value>AboutTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;AboutTableLayoutPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TableLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AboutTableLayoutPanel.Parent" xml:space="preserve">
+    <value>AboutTabPage</value>
+  </data>
+  <data name="&gt;&gt;AboutTableLayoutPanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="IconPictureBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 6</value>
+  </data>
+  <data name="IconPictureBox.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 6, 15, 3</value>
+  </data>
+  <data name="IconPictureBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>48, 48</value>
+  </data>
+  <data name="IconPictureBox.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="IconPictureBox.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="IconPictureBox.TabStop" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;IconPictureBox.Name" xml:space="preserve">
+    <value>IconPictureBox</value>
+  </data>
+  <data name="&gt;&gt;IconPictureBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;IconPictureBox.Parent" xml:space="preserve">
+    <value>AboutTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;IconPictureBox.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="ProductLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="ProductLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 14.25pt, style=Bold</value>
+  </data>
+  <data name="ProductLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>69, 3</value>
+  </data>
+  <data name="ProductLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 0</value>
+  </data>
+  <data name="ProductLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 25</value>
+  </data>
+  <data name="ProductLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="ProductLabel.Text" xml:space="preserve">
+    <value>Product</value>
+  </data>
+  <data name="&gt;&gt;ProductLabel.Name" xml:space="preserve">
+    <value>ProductLabel</value>
+  </data>
+  <data name="&gt;&gt;ProductLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ProductLabel.Parent" xml:space="preserve">
+    <value>AboutTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;ProductLabel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="VersionLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="VersionLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>69, 30</value>
+  </data>
+  <data name="VersionLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 2, 3, 0</value>
+  </data>
+  <data name="VersionLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 15</value>
+  </data>
+  <data name="VersionLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="VersionLabel.Text" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="&gt;&gt;VersionLabel.Name" xml:space="preserve">
+    <value>VersionLabel</value>
+  </data>
+  <data name="&gt;&gt;VersionLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;VersionLabel.Parent" xml:space="preserve">
+    <value>AboutTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;VersionLabel.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="CopyrightLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="CopyrightLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>69, 59</value>
+  </data>
+  <data name="CopyrightLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 14, 3, 0</value>
+  </data>
+  <data name="CopyrightLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 15</value>
+  </data>
+  <data name="CopyrightLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="CopyrightLabel.Text" xml:space="preserve">
+    <value>Copyright</value>
+  </data>
+  <data name="&gt;&gt;CopyrightLabel.Name" xml:space="preserve">
+    <value>CopyrightLabel</value>
+  </data>
+  <data name="&gt;&gt;CopyrightLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;CopyrightLabel.Parent" xml:space="preserve">
+    <value>AboutTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;CopyrightLabel.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="LicenseLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="LicenseLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>69, 80</value>
+  </data>
+  <data name="LicenseLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 6, 3, 0</value>
+  </data>
+  <data name="LicenseLabel.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>290, 0</value>
+  </data>
+  <data name="LicenseLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>290, 30</value>
+  </data>
+  <data name="LicenseLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="LicenseLabel.Text" xml:space="preserve">
+    <value>Free software under the GNU General Public License, version 3. It comes without any warranty.</value>
+  </data>
+  <data name="&gt;&gt;LicenseLabel.Name" xml:space="preserve">
+    <value>LicenseLabel</value>
+  </data>
+  <data name="&gt;&gt;LicenseLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;LicenseLabel.Parent" xml:space="preserve">
+    <value>AboutTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;LicenseLabel.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="WebsiteLinkLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="WebsiteLinkLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>69, 124</value>
+  </data>
+  <data name="WebsiteLinkLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 14, 3, 0</value>
+  </data>
+  <data name="WebsiteLinkLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>80, 15</value>
+  </data>
+  <data name="WebsiteLinkLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="WebsiteLinkLabel.Text" xml:space="preserve">
+    <value>Website</value>
+  </data>
+  <data name="&gt;&gt;WebsiteLinkLabel.Name" xml:space="preserve">
+    <value>WebsiteLinkLabel</value>
+  </data>
+  <data name="&gt;&gt;WebsiteLinkLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;WebsiteLinkLabel.Parent" xml:space="preserve">
+    <value>AboutTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;WebsiteLinkLabel.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="ButtonsFlowLayoutPanel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="ButtonsFlowLayoutPanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="ButtonsFlowLayoutPanel.FlowDirection" type="System.Windows.Forms.FlowDirection, System.Windows.Forms">
+    <value>RightToLeft</value>
+  </data>
+  <data name="ButtonsFlowLayoutPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 492</value>
+  </data>
+  <data name="ButtonsFlowLayoutPanel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 12, 0, 0</value>
+  </data>
+  <data name="ButtonsFlowLayoutPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>392, 34</value>
+  </data>
+  <data name="ButtonsFlowLayoutPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="ButtonsFlowLayoutPanel.WrapContents" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;ButtonsFlowLayoutPanel.Name" xml:space="preserve">
+    <value>ButtonsFlowLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;ButtonsFlowLayoutPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ButtonsFlowLayoutPanel.Parent" xml:space="preserve">
+    <value>RootTableLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;ButtonsFlowLayoutPanel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="DialogCancelButton.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="DialogCancelButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>301, 3</value>
+  </data>
+  <data name="DialogCancelButton.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>88, 28</value>
+  </data>
+  <data name="DialogCancelButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>88, 28</value>
+  </data>
+  <data name="DialogCancelButton.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="DialogCancelButton.Text" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="&gt;&gt;DialogCancelButton.Name" xml:space="preserve">
+    <value>DialogCancelButton</value>
+  </data>
+  <data name="&gt;&gt;DialogCancelButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;DialogCancelButton.Parent" xml:space="preserve">
+    <value>ButtonsFlowLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;DialogCancelButton.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="OkButton.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="OkButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>207, 3</value>
+  </data>
+  <data name="OkButton.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>88, 28</value>
+  </data>
+  <data name="OkButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>88, 28</value>
+  </data>
+  <data name="OkButton.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="OkButton.Text" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="&gt;&gt;OkButton.Name" xml:space="preserve">
+    <value>OkButton</value>
+  </data>
+  <data name="&gt;&gt;OkButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;OkButton.Parent" xml:space="preserve">
+    <value>ButtonsFlowLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;OkButton.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="$this.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
+    <value>GrowAndShrink</value>
+  </data>
+  <data name="$this.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>12, 12, 12, 12</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>3D Birds (OpenGL)</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>SettingsForm</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>

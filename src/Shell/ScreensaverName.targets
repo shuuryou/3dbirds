@@ -1,0 +1,81 @@
+<Project>
+
+  <!-- Windows reads the screensaver display name from string resource 1.
+       Patch the apphost before single-file bundling. Updating resources later truncates the bundle. -->
+  <UsingTask TaskName="SetScreensaverName" TaskFactory="RoslynCodeTaskFactory"
+             AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <File ParameterType="System.String" Required="true" />
+      <Name ParameterType="System.String" Required="true" />
+    </ParameterGroup>
+    <Task>
+      <Code Type="Class" Language="cs"><![CDATA[
+using System;
+using System.IO;
+using System.Runtime.InteropServices;
+using System.Text;
+using Microsoft.Build.Utilities;
+
+public class SetScreensaverName : Task
+{
+    const int StringTable = 6;          // RT_STRING: the kind of resource that holds texts
+    const int TextsPerBlock = 16;       // Windows stores texts in blocks; the first one has numbers 0 to 15
+    const int NumberOfName = 1;
+    const ushort AnyLanguage = 0;
+
+    [DllImport("kernel32", SetLastError = true, CharSet = CharSet.Unicode)]
+    static extern IntPtr BeginUpdateResource(string file, bool deleteExisting);
+
+    [DllImport("kernel32", SetLastError = true)]
+    static extern bool UpdateResource(IntPtr update, IntPtr kind, IntPtr block, ushort language, byte[] data,
+        uint size);
+
+    [DllImport("kernel32", SetLastError = true)]
+    static extern bool EndUpdateResource(IntPtr update, bool discard);
+
+    public string File { get; set; }
+    public string Name { get; set; }
+
+    public override bool Execute()
+    {
+        byte[] block = MakeBlock();
+        IntPtr update = BeginUpdateResource(File, false);
+        if (update == IntPtr.Zero) return Fail("BeginUpdateResource");
+        if (!UpdateResource(update, (IntPtr)StringTable, (IntPtr)1, AnyLanguage, block, (uint)block.Length))
+        {
+            Fail("UpdateResource");
+            EndUpdateResource(update, true);
+            return false;
+        }
+        return EndUpdateResource(update, false) || Fail("EndUpdateResource");
+    }
+
+    /// Every text is its length, followed by its characters. A text that does not exist has length 0.
+    byte[] MakeBlock()
+    {
+        var bytes = new MemoryStream();
+        var writer = new BinaryWriter(bytes);
+        for (int number = 0; number < TextsPerBlock; number++)
+        {
+            string text = number == NumberOfName ? Name : "";
+            writer.Write((ushort)text.Length);
+            writer.Write(Encoding.Unicode.GetBytes(text));
+        }
+        return bytes.ToArray();
+    }
+
+    bool Fail(string function)
+    {
+        Log.LogError(function + " failed for " + File + ", error " + Marshal.GetLastWin32Error());
+        return false;
+    }
+}
+]]></Code>
+    </Task>
+  </UsingTask>
+
+  <Target Name="NameTheScreensaver" AfterTargets="_CreateAppHost" Condition="Exists('$(AppHostIntermediatePath)')">
+    <SetScreensaverName File="$(AppHostIntermediatePath)" Name="$(Product)" />
+  </Target>
+
+</Project>

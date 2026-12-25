@@ -1,0 +1,90 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>Birds3D</RootNamespace>
+    <AssemblyName>Birds3D</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <BuildStamp>$([System.DateTime]::Now.ToString("HHmm"))</BuildStamp>
+    <BuildDays>$([System.Math]::Floor($([System.DateTime]::Now.Subtract($([System.DateTime]::new(2000,1,1))).TotalDays)))</BuildDays>
+    <Version>1.0.$(BuildDays).$([System.Int32]::Parse($(BuildStamp)))</Version>
+    <AssemblyVersion>$(Version)</AssemblyVersion>
+    <FileVersion>$(Version)</FileVersion>
+    <InformationalVersion>$(Version)</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Product>3D Birds (OpenGL)</Product>
+    <AssemblyTitle>$(Product)</AssemblyTitle>
+    <Description>$(Product)</Description>
+    <Company>Shuuryou</Company>
+    <Copyright>Copyright © 2026 Shuuryou</Copyright>
+    <PackageProjectUrl>https://github.com/shuuryou/3dbirds</PackageProjectUrl>
+    <PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression>
+    <ApplicationIcon>Shell\Screensaver.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <AssemblyMetadata Include="Website" Value="$(PackageProjectUrl)" />
+  </ItemGroup>
+  <Import Project="Shell\ScreensaverName.targets" />
+
+  <PropertyGroup>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <Target Name="MakeScreensaver" AfterTargets="Publish">
+    <PropertyGroup>
+      <RepositoryFolder>$(MSBuildProjectDirectory)\..\</RepositoryFolder>
+      <ScreensaverFile>$(RepositoryFolder)dist\ssbirds.scr</ScreensaverFile>
+    </PropertyGroup>
+    <ItemGroup>
+      <LegalFile Include="$(RepositoryFolder)LICENSE" />
+      <LegalFile Include="$(RepositoryFolder)ADDITIONAL-TERMS.md" />
+      <LegalFile Include="$(RepositoryFolder)THIRD-PARTY-NOTICES.md" />
+    </ItemGroup>
+    <Copy SourceFiles="$(PublishDir)Birds3D.exe" DestinationFiles="$(ScreensaverFile)" />
+    <Copy SourceFiles="@(LegalFile)" DestinationFolder="$(RepositoryFolder)dist" />
+    <GetFileHash Files="$(ScreensaverFile)" Algorithm="SHA256">
+      <Output TaskParameter="Hash" PropertyName="ScreensaverHash" />
+    </GetFileHash>
+    <WriteLinesToFile File="$(ScreensaverFile).sha256" Lines="$(ScreensaverHash)  ssbirds.scr"
+                      Overwrite="true" />
+  </Target>
+
+  <ItemGroup Condition="'$(Configuration)' != 'Debug'">
+    <Compile Remove="Tools\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Raylib-cs" Version="8.1.0" />
+    <Using Remove="System.Drawing" />
+    <EmbeddedResource Include="Shaders\*.*" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Shell\SettingsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Shell\SettingsForm.Designer.cs">
+      <DependentUpon>SettingsForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Shell\SettingsForm.resx">
+      <DependentUpon>SettingsForm.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
